@@ -51,7 +51,7 @@ dev.off()
 # Plot snowfall
 taf.png("snowfall")
 par(plt=c(0.1750, 0.9475, 0.1700, 0.8633))
-barplot(snowfall, horiz=TRUE, las=1, xlab="Snowfall per year (cm)")
+barplot(snowfall, horiz=TRUE, las=1, xlab="Snowfall per year (cm)", col="skyblue")
 dev.off()
 
 # Plot snowy days
